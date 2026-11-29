@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T14:57:30Z",
- "day": "2026-11-28",
+ "updated": "2026-11-29T14:56:29Z",
+ "day": "2026-11-29",
  "tiers": [
   "HOT",
   "WARM",
@@ -17514,37 +17514,6 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-506330-73-00"
   },
   {
-   "nct": "2024-518303-21-00",
-   "source": "ctis",
-   "field": "oncology",
-   "score": 80,
-   "tier": "WARM",
-   "modality": "drug",
-   "note": "",
-   "region_sites": [],
-   "sponsor": "Ipsen Bioscience Inc.",
-   "title": "An open-label, randomised, multicentre, phase III study of irinotecan liposome injection, oxaliplatin, 5-fluorouracil/leucovorin versus nab-paclitaxel plus gemcitabine in subjects who have not previously received chemotherapy for metastatic adenocarcinoma of the pancreas",
-   "status": "CTIS status 8",
-   "phase": "PHASE3",
-   "countries": [
-    "Spain"
-   ],
-   "conditions": [
-    "Metastatic Pancreatic Adenocarcinoma"
-   ],
-   "posted": "2024-10-17",
-   "summary": "Alexandrov is a GCP-certified, 40-investigator oncology centre with metastatic disease expertise, inpatient capacity, and imaging/pharmacy infrastructure—exactly positioned for Ipsen's pancreatic Phase III requiring robust chemotherapy administration and safety monitoring.",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "email to Ipsen clinical operations + trial sponsor contact (via CTIS or Ipsen.com clinical affairs)",
-   "who": "Clinical Trial Manager or Regional Medical Lead (Oncology) at Ipsen Bioscience",
-   "angle": "Alexandrov holds rare metastatic pancreatic disease volume in Eastern Europe with 10+ active industry trials and established sponsor relationships—offering site expansion for the nab-paclitaxel/gemcitabine arm in an underserved geography.",
-   "opener": "We represent N.N. Alexandrov National Cancer Centre (Minsk), a 40-GCP-investigator solid tumour centre actively enrolling metastatic pancreatic cases with on-site ICU, chemotherapy pharmacy, and -80°C biobanking. Given your Phase III pancreatic adenocarcinoma study currently sites only Spain, we'd like to discuss opening a Belarusian site to accelerate recruitment and diversify your Eastern European footprint. May we schedule a brief call with your clinical operations team? — Mediogram BD",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-518303-21-00"
-  },
-  {
    "nct": "2025-523684-38-00",
    "source": "ctis",
    "field": "oncology",
@@ -17580,6 +17549,37 @@
    "angle": "The trial is active in 5 EU countries but notably absent from Belarus—Mediogram can unlock a GCP-certified, 40-investigator pancreatic/metastatic site with existing Phase 3 infrastructure and ethics approval in 6–8 weeks.",
    "opener": "We've identified ASP3082 Phase 3 enrollment opportunity at the N.N. Alexandrov National Cancer Centre in Minsk—40 GCP-certified investigators, established metastatic PDAC patient volume, full on-site pharmacy and imaging, and ethics/regulatory already in place through our EU entity. Would your team like a formal site feasibility package? Best, Mediogram BD",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2025-523684-38-00"
+  },
+  {
+   "nct": "2024-518303-21-00",
+   "source": "ctis",
+   "field": "oncology",
+   "score": 80,
+   "tier": "WARM",
+   "modality": "drug",
+   "note": "",
+   "region_sites": [],
+   "sponsor": "Ipsen Bioscience Inc.",
+   "title": "An open-label, randomised, multicentre, phase III study of irinotecan liposome injection, oxaliplatin, 5-fluorouracil/leucovorin versus nab-paclitaxel plus gemcitabine in subjects who have not previously received chemotherapy for metastatic adenocarcinoma of the pancreas",
+   "status": "CTIS status 8",
+   "phase": "PHASE3",
+   "countries": [
+    "Spain"
+   ],
+   "conditions": [
+    "Metastatic Pancreatic Adenocarcinoma"
+   ],
+   "posted": "2024-10-17",
+   "summary": "Alexandrov is a GCP-certified, 40-investigator oncology centre with metastatic disease expertise, inpatient capacity, and imaging/pharmacy infrastructure—exactly positioned for Ipsen's pancreatic Phase III requiring robust chemotherapy administration and safety monitoring.",
+   "email": "",
+   "phone": "",
+   "contact_name": "",
+   "pi": "",
+   "channel": "email to Ipsen clinical operations + trial sponsor contact (via CTIS or Ipsen.com clinical affairs)",
+   "who": "Clinical Trial Manager or Regional Medical Lead (Oncology) at Ipsen Bioscience",
+   "angle": "Alexandrov holds rare metastatic pancreatic disease volume in Eastern Europe with 10+ active industry trials and established sponsor relationships—offering site expansion for the nab-paclitaxel/gemcitabine arm in an underserved geography.",
+   "opener": "We represent N.N. Alexandrov National Cancer Centre (Minsk), a 40-GCP-investigator solid tumour centre actively enrolling metastatic pancreatic cases with on-site ICU, chemotherapy pharmacy, and -80°C biobanking. Given your Phase III pancreatic adenocarcinoma study currently sites only Spain, we'd like to discuss opening a Belarusian site to accelerate recruitment and diversify your Eastern European footprint. May we schedule a brief call with your clinical operations team? — Mediogram BD",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-518303-21-00"
   },
   {
    "nct": "2024-519218-30-00",
@@ -20190,15 +20190,15 @@
     "Metastatic Breast Cancer"
    ],
    "posted": "2025-07-25",
-   "summary": "",
+   "summary": "Olema Oncology is running a Phase III breast cancer trial (ER+/HER2- with ribociclib + palazestrant) across 24 countries and needs to expand enrollment in Eastern Europe where Mediogram has established oncology infrastructure.",
    "email": "OPERA-02@olema.com",
    "phone": "415-651-7206",
    "contact_name": "Olema Oncology, Inc.",
    "pi": "Medical Director, MD (Olema Oncology, Inc.)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "Email to study contact + LinkedIn to Olema's Clinical Operations lead",
+   "who": "Olema Oncology Clinical Trial Operations or Regional Expansion Manager",
+   "angle": "N.N. Alexandrov has 40 GCP-certified investigators and proven Phase III oncology experience; Belarus is an untapped geography in OPERA-02's footprint that can accelerate recruitment in a high-incidence breast cancer population.",
+   "opener": "We're writing on behalf of the N.N. Alexandrov National Cancer Centre in Minsk—a 40-investigator, GCP-certified solid tumor center with active Phase III oncology trial experience and full on-site infrastructure (ICU, imaging, investigational pharmacy, -80°C storage). We noticed OPERA-02 is recruiting across Central/Eastern Europe but hasn't yet activated in Belarus; we'd welcome a brief conversation about bringing this ER+/HER2- breast cancer study to our site. — Mediogram BD",
    "url": "https://clinicaltrials.gov/study/NCT07085767"
   },
   {
@@ -20253,15 +20253,15 @@
     "Breast Cancer"
    ],
    "posted": "2025-07-14",
-   "summary": "",
+   "summary": "Alexandrov is a 40-investigator, GCP-certified oncology centre with active Phase III experience and HR+ breast cancer patient populations, ideally positioned for Pfizer's endocrine therapy trial across Eastern Europe.",
    "email": "ClinicalTrials.gov_Inquiries@pfizer.com",
    "phone": "1-800-718-1021",
    "contact_name": "Pfizer CT.gov Call Center",
    "pi": "Pfizer CT.gov Call Center (Pfizer)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "Pfizer Oncology Regional Medical Lead (Eastern Europe) + Clinical Operations via LinkedIn or Pfizer's regional CRO contact list",
+   "who": "Pfizer Regional Medical Director, Oncology (Eastern Europe); escalate through Pfizer's contracted CRO if trial protocol is locked",
+   "angle": "Alexandrov operates across all four HR+ breast cancer patient segments (treatment-naïve, prior CDK4/6, prior fulvestrant, metastatic) with active inpatient capacity and -80°C pharmacy infrastructure already aligned to Pfizer phase III GCP standards.",
+   "opener": "We are Mediogram, clinical operations partner in Belarus supporting Pfizer phase III/IV oncology expansion. Alexandrov National Cancer Centre (Minsk) has 40 GCP investigators, active breast oncology pipeline with HR+/HER2- populations, inpatient ICU, and regulatory/ethics infrastructure ready for PF-07248144 + fulvestrant enrollment. Would you have 15 min this week to discuss site feasibility and patient access in this region?",
    "url": "https://clinicaltrials.gov/study/NCT07062965"
   },
   {
@@ -21031,15 +21031,15 @@
     "Gastric / Gastroesophageal Junction Adenocarcinoma"
    ],
    "posted": "2026-04-02",
-   "summary": "",
+   "summary": "Shanghai Zhongshan Hospital is a leading Chinese academic medical center running a Phase III gastric cancer trial with ctDNA-guided treatment decisions, and they need geographically diverse, GCP-certified sites with strong oncology infrastructure to expand enrollment beyond China.",
    "email": "wang.xuefei@zs-hospital.sh.cn",
    "phone": "+86 21 64041990",
    "contact_name": "Xuefei Wang, MD, PhD",
    "pi": "Yihong Sun (Shanghai Zhongshan Hospital)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "Email to study contact",
+   "who": "Xuefei Wang, MD, PhD (Study Contact)",
+   "angle": "Alexandrov Centre offers immediate access to a GCP-certified, high-volume gastric cancer population with on-site molecular infrastructure (ctDNA processing capability via -80°C storage and investigational pharmacy) to accelerate MRD-guided adjuvant cohort accrual.",
+   "opener": "Dear Dr. Wang, Mediogram represents the N.N. Alexandrov National Cancer Centre in Minsk, a 40-investigator GCP-certified oncology centre with dedicated gastric cancer expertise and inpatient surgical capacity. We are interested in discussing site activation for your ctDNA-MRD-guided adjuvant therapy trial—our centre has the biobanking infrastructure, regulatory pre-clearance, and patient volume to support rapid enrollment. Would you be available for a brief call this week? Best regards, Mediogram BD",
    "url": "https://clinicaltrials.gov/study/NCT07508956"
   },
   {
@@ -21394,15 +21394,15 @@
     "Gastroesophageal Junction Adenocarcinoma"
    ],
    "posted": "2025-06-29",
-   "summary": "",
+   "summary": "BeOne Medicines is recruiting for a Phase III oncology trial across 16 countries including Eastern Europe, and the Alexandrov Centre's GCP-certified gastric cancer expertise and inpatient infrastructure make it an ideal site for their tislelizumab-chemotherapy study.",
    "email": "clinicaltrials@beonemed.com",
    "phone": "1-877-828-5568",
    "contact_name": "BeOne Medicines",
    "pi": "Study Director (BeOne Medicines)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Clinical Operations or Trial Manager at BeOne Medicines",
+   "angle": "Alexandrov Centre has active gastric/GI oncology patient volume, 40 GCP investigators, and established Phase III trial experience—filling a recruitment gap in an underserved Eastern European region.",
+   "opener": "We've identified your tislelizumab Phase III gastric adenocarcinoma trial as a strong fit for the N.N. Alexandrov National Cancer Centre in Minsk, which brings 40 GCP-certified investigators, robust GI oncology patient populations, and proven Phase III execution. We partner with this centre through our Lithuania-based EU entity and manage all regulatory, ethics, and site logistics in-country. Would you have time for a brief call to discuss Alexandrov as a potential recruitment site?",
    "url": "https://clinicaltrials.gov/study/NCT07043400"
   },
   {
@@ -21439,15 +21439,15 @@
     "Gastroenteropancreatic Neuroendocrine Tumor (GEP-NET)"
    ],
    "posted": "2025-01-20",
-   "summary": "",
+   "summary": "Alexandrov is a GCP-certified, infrastructure-rich oncology centre with proven Phase III trial experience and somatostatin receptor imaging/nuclear medicine capabilities—ideal for Novartis's radiopharmaceutical NET study.",
    "email": "novartis.email@novartis.com",
    "phone": "1-888-669-6682",
    "contact_name": "Novartis Pharmaceuticals",
    "pi": "Novartis Pharmaceuticals (Novartis Pharmaceuticals)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "Email to Novartis study contact + LinkedIn outreach to medical affairs lead",
+   "who": "Novartis Oncology Clinical Operations or Medical Affairs (study contact route); Regional Medical Lead for Central/Eastern Europe (strategy route)",
+   "angle": "Alexandrov's existing nuclear medicine/imaging infrastructure, 40 certified investigators, and on-site ICU position it uniquely for [177Lu]Lu-DOTA-TATE Phase III patient enrollment in an underserved geography already listed in your trial footprint.",
+   "opener": "We are Mediogram, a clinical-execution partner launching oncology capability in Eastern Europe through the N.N. Alexandrov National Cancer Centre in Minsk—a GCP-certified, 40-investigator centre with on-site nuclear medicine imaging, -80 °C pharmacy, and ICU supporting Phase III solid-tumour trials. We understand you are actively recruiting for the [177Lu]Lu-DOTA-TATE GEP-NET study and would welcome a discussion on how Alexandrov can support patient enrollment and trial operations in this region. — Mediogram BD",
    "url": "https://clinicaltrials.gov/study/NCT06784752"
   },
   {
@@ -23304,15 +23304,15 @@
     "Aphakia Cataract"
    ],
    "posted": "2026-05-26",
-   "summary": "",
+   "summary": "Adaptilens is a medical device company developing accommodating intraocular lenses for cataract surgery, and 10th City Clinical Hospital is a high-volume, fully-equipped republican eye centre with established cataract surgery capabilities and GCP infrastructure.",
    "email": "lianeclamen@adaptilens.com",
    "phone": "617-680-6888",
    "contact_name": "Liane Clamen, MD",
    "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Liane Clamen, MD (Study Contact)",
+   "angle": "10th City's 50+ monthly cataract cases, 5 GCP-certified investigators, and on-site OR/pharmacy/imaging make it an ideal Phase III/IV site for Adaptilens IOL evaluation in Eastern Europe.",
+   "opener": "Dear Dr. Clamen, Mediogram is a clinical-execution partner establishing ophthalmology trial capacity in Eastern Europe. We represent 10th City Clinical Hospital in Minsk—a 50-bed republican eye centre performing 50+ cataract surgeries monthly with 5 GCP-certified investigators and full regulatory/pharmacy infrastructure. We understand Adaptilens is preparing to open the Clinical Evaluation of the Adaptilens Accommodating IOL, and we believe 10th City would be an excellent fit as a Phase III/IV investigator site. Would you have 20 minutes next week to discuss site capabilities and your enrollment timeline? Best regards, [Your Name], Business Development, Mediogram",
    "url": "https://clinicaltrials.gov/study/NCT07607860"
   },
   {
@@ -23338,15 +23338,15 @@
     "Cataract"
    ],
    "posted": "2026-03-13",
-   "summary": "",
+   "summary": "Carl Zeiss Meditec is a global ophthalmology device manufacturer running a Phase IV toric IOL cataract study across Western Europe, and 10th City's high-volume cataract surgery program with GCP-certified team can expand their recruitment footprint into Eastern Europe.",
    "email": "grant.sharpe@zeiss.com",
    "phone": "+447918937014",
    "contact_name": "Grant Sharpe",
    "pi": "Gerd Auffarth, Dr. Med (University Hospital Heidelberg)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Grant Sharpe, Study Contact",
+   "angle": "10th City Clinical Hospital operates as Belarus's republican eye centre with 50+ eligible cataract patients monthly and existing GCP infrastructure, offering geographic diversification and faster enrollment for the PACE trial.",
+   "opener": "Hi Grant, we represent 10th City Clinical Hospital in Minsk, the leading ophthalmology centre in Belarus performing 50+ cataract surgeries monthly with 5 GCP-certified investigators and full on-site trial infrastructure. We're interested in discussing whether the PACE study could benefit from a high-volume Eastern European site, and we manage regulatory, ethics, and logistics through our EU entity. Would you have 20 minutes next week to explore fit?",
    "url": "https://clinicaltrials.gov/study/NCT07471295"
   },
   {
@@ -23368,15 +23368,15 @@
     "Ocular Infections"
    ],
    "posted": "2026-02-18",
-   "summary": "",
+   "summary": "VISUfarma is launching a device trial for pre/post-operative eyelid hygiene in cataract surgery and infection prevention, which directly aligns with 10th City's high-volume cataract program and GCP infrastructure.",
    "email": "a.bigioni@crolife.eu",
    "phone": "00393492862271",
    "contact_name": "Anna Rita Bigioni, PhD",
    "pi": "Anna Rita Bigioni (CROlife srl)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Anna Rita Bigioni, PhD (Study Contact/CROlife srl)",
+   "angle": "10th City's 50+ monthly cataract cases and trauma throughput makes it an ideal site for rapid EPD-09-25 enrollment, with ready GCP investigators and regulatory support via Mediogram's EU entity.",
+   "opener": "Dear Dr. Bigioni, Mediogram partners with 10th City Clinical Hospital in Minsk—the republican eye centre with ~50 eligible cataract cases monthly and 5 GCP-certified investigators. We believe EPD-09-25 fits their surgical workflow and would strengthen your enrollment timeline. Would you be open to a brief call this week to explore site fit?",
    "url": "https://clinicaltrials.gov/study/NCT07418333"
   },
   {
@@ -23397,15 +23397,15 @@
     "Cataract Surgery"
    ],
    "posted": "2025-12-12",
-   "summary": "",
+   "summary": "LCA Pharmaceutical is a European device company launching a viscoelastic comparator study (IXIUM TWIN vs. HEALON) for cataract surgery, and 10th City Clinical Hospital is a republican eye centre with mature surgical infrastructure and eligible patient volume to support Phase III device trials.",
    "email": "pvincent@lca-pharma.com",
    "phone": "02 37 33 39 30",
    "contact_name": "Patrice VINCENT",
    "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Patrice Vincent, Study Contact",
+   "angle": "10th City's high-volume cataract surgery program (50+ eligible patients/month), GCP-certified investigator team, and on-site operating theatres position it as an ideal site for rapid IXIUM TWIN enrollment in a competitive device trial landscape.",
+   "opener": "Dear Patrice,\n\nMediaogram partners with leading ophthalmology centres across Eastern Europe to accelerate device and pharmaceutical trials. We represent 10th City Clinical Hospital in Minsk—a republican eye centre performing 50+ cataract procedures monthly with 5 GCP-certified investigators and full surgical infrastructure.\n\nWe believe this site could meaningfully contribute to your IXIUM TWIN viscoelastic study. Would you be open to a brief call to explore fit?\n\nBest regards,\nMediaogram BD",
    "url": "https://clinicaltrials.gov/study/NCT07279506"
   },
   {
@@ -23430,15 +23430,15 @@
     "Ocular Hypertension"
    ],
    "posted": "2025-10-20",
-   "summary": "",
+   "summary": "SpyGlass Pharma is a device company running a Phase III glaucoma/cataract trial combining a bimatoprost implant with a novel IOL, currently recruiting only in the US but needing international expansion capacity.",
    "email": "clinical@spyglasspharma.com",
    "phone": "949-284-6904",
    "contact_name": "Director, Clinical Affairs",
    "pi": "Paul Yoo, OD (SpyGlass Pharma)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email to clinical affairs + LinkedIn outreach to Paul Yoo",
+   "who": "Director, Clinical Affairs (clinical@spyglasspharma.com) + Paul Yoo as secondary; CC: clinical operations/global sites lead",
+   "angle": "10th City Clinical Hospital Minsk offers rapid cataract-glaucoma patient volume (~50/month), full surgical infrastructure, and GCP-certified investigators to accelerate Rhine trial enrollment outside the US market.",
+   "opener": "We've identified 10th City Clinical Hospital in Minsk as a potential investigative site for the Rhine trial—they perform 50+ eligible cataract and glaucoma procedures monthly with 5 GCP-certified investigators and on-site surgical theatre, inpatient care, and investigational pharmacy. We manage all local regulatory, ethics, and logistics through our Lithuanian EU entity. Would you have 20 minutes this week to discuss site activation for Eastern Europe?",
    "url": "https://clinicaltrials.gov/study/NCT07218783"
   },
   {
