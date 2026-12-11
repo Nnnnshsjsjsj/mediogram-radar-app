@@ -1,12 +1,6 @@
 {
  "history": [
   {
-   "day": "2026-11-10",
-   "new_leads": 6,
-   "hot": 255,
-   "active": 1512
-  },
-  {
    "day": "2026-11-11",
    "new_leads": 0,
    "hot": 255,
@@ -179,6 +173,12 @@
    "new_leads": 10,
    "hot": 300,
    "active": 1811
+  },
+  {
+   "day": "2026-12-11",
+   "new_leads": 12,
+   "hot": 304,
+   "active": 1821
   }
  ]
 }
