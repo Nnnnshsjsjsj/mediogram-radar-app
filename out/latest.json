@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T21:28:39Z",
- "day": "2026-12-12",
+ "updated": "2026-12-13T20:48:09Z",
+ "day": "2026-12-13",
  "tiers": [
   "HOT",
   "WARM",
@@ -28,7 +28,7 @@
   }
  },
  "counts": {
-  "new_leads": 1,
+  "new_leads": 0,
   "hot": 304,
   "warm": 695,
   "in_region": 62,
@@ -21924,15 +21924,15 @@
     "Prostatic Neoplasms"
    ],
    "posted": "2026-12-09",
-   "summary": "",
+   "summary": "St. Olavs Hospital is a Norwegian academic medical center running a Phase III prostate cancer radiotherapy trial, and while their current sites are in Norway, they will likely need to expand to meet enrollment targets across Northern Europe.",
    "email": "torgrim.tandstad@stolav.no",
    "phone": "004792294398",
    "contact_name": "Torgrim Tandstad, MD, PhD",
    "pi": "Torgrim Tandstad, MD, PhD (St. Olavs Hospital)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "Email to study contact with LinkedIn research",
+   "who": "Torgrim Tandask, MD, PhD (Study Contact/PI)",
+   "angle": "The Alexandrov Centre's 40 GCP-certified investigators and existing Phase III oncology infrastructure can accelerate enrollment for high-risk prostate cancer patients in an underserved Eastern European geography.",
+   "opener": "Dear Dr. Tandstad, we work with the N.N. Alexandrov National Cancer Centre in Minsk, which manages 10+ industry trials annually and has deep expertise in solid tumor Phase III studies. As your proton/photon radiotherapy trial approaches recruitment, we'd welcome a brief call to discuss whether Eastern European expansion could strengthen your enrollment strategy. Best regards, [Your name], BD Lead, Mediogram",
    "url": "https://clinicaltrials.gov/study/NCT07984314"
   },
   {
@@ -25115,15 +25115,15 @@
     "Dry Eye Disease (DED)"
    ],
    "posted": "2025-03-17",
-   "summary": "",
+   "summary": "Lunan Better Pharmaceutical is a Chinese pharma company running a Phase III dry eye disease trial currently limited to China, and they need to expand their geographic footprint to meet regulatory requirements for global registration.",
    "email": "jie_yingcn@aliyun.com",
    "phone": "86-010-58269675",
    "contact_name": "Ying Jie, Doctor of Philosophy",
    "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Ying Jie, Study Contact/Project Lead",
+   "angle": "10th City Clinical Hospital's established ophthalmology infrastructure and GCP-certified team can rapidly activate dry eye disease patient recruitment in an underrepresented Eastern European region.",
+   "opener": "Dear Dr. Jie,\n\nMediaogram partners with leading ophthalmology centres across Eastern Europe to support Phase III expansion. We've recently activated 10th City Clinical Hospital in Minsk—the region's republican eye centre—which can screen ~50 eligible DED patients monthly with 5 GCP-certified investigators and full on-site capabilities (pharmacy, imaging, ethics). We'd welcome a brief call to discuss how Mediogram can accelerate your Lifitegrast trial's geographic diversity and timeline.\n\nBest regards,\nMediaogram BD",
    "url": "https://clinicaltrials.gov/study/NCT06879782"
   },
   {
@@ -25146,15 +25146,15 @@
     "Thyroid Eye Disease"
    ],
    "posted": "2026-09-21",
-   "summary": "",
+   "summary": "Viridian Therapeutics is developing veligrotug for thyroid eye disease and is actively recruiting for a Phase IV trial, making them a strong fit for Mediogram's ophthalmology expansion at a specialized centre with expertise in orbital/anterior segment pathology.",
    "email": "proguska@viridiantherapeutics.com",
    "phone": "617-750-5112",
    "contact_name": "Paulina Roguska",
    "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Paulina Roguska, Study Contact",
+   "angle": "10th City Clinical Hospital's republican eye centre status, GCP-certified investigator team, and established infrastructure (pharmacy, imaging, inpatient capacity) position it as a viable site for enrolling TED patients in Eastern Europe.",
+   "opener": "Hi Paulina, Mediogram is expanding ophthalmology trial execution across Eastern Europe and recently partnered with 10th City Clinical Hospital in Minsk—a republican eye centre with 5 GCP-certified investigators, dedicated imaging/pharmacy, and consistent monthly volume in anterior and posterior segment pathology. We noticed Viridian is actively recruiting for the veligrotug Phase IV trial and would welcome a conversation about whether Minsk could serve your geographic expansion. Best regards, [Your Name], BD Lead, Mediogram",
    "url": "https://clinicaltrials.gov/study/NCT07832136"
   },
   {
@@ -25178,15 +25178,15 @@
     "Graves Orbitopathy"
    ],
    "posted": "2026-08-07",
-   "summary": "",
+   "summary": "Sling Therapeutics is running a Phase III trial for linsitinib in thyroid eye disease, a rare orbital inflammatory condition that requires specialized neuro-ophthalmology expertise and imaging capabilities.",
    "email": "cathy.radovich@slingtx.com",
    "phone": "(734) 223-1786",
    "contact_name": "Cathy Radovich",
    "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Cathy Radovich, Study Contact",
+   "angle": "10th City Clinical Hospital operates as Belarus's republican eye centre with vitreoretinal and advanced imaging infrastructure, plus GCP-certified investigators and local ethics approval—rare assets in Eastern Europe for rare-disease trials requiring neuro-ophthalmology expertise.",
+   "opener": "Dear Cathy,\n\nMediaogram is a clinical-execution partner expanding ophthalmology trial capacity in Eastern Europe. We've partnered with 10th City Clinical Hospital in Minsk—the republican eye centre—which has the specialized neuro-ophthalmology team, advanced imaging, GCP certifications, and ethics infrastructure to support TED trials currently unavailable in the region. Would a brief call make sense to explore site feasibility for linsitinib or future Sling studies?\n\nBest regards,\nMediaogram BD",
    "url": "https://clinicaltrials.gov/study/NCT07753603"
   },
   {
@@ -25209,15 +25209,15 @@
     "Thyroid Eye Disease, TED"
    ],
    "posted": "2026-06-02",
-   "summary": "",
+   "summary": "Minghui Pharma is a Chinese biotech running a Phase III TED drug trial currently recruiting only in the US, and would benefit from expanded enrollment capacity in Eastern Europe through a GCP-certified, full-service site.",
    "email": "jwshi@minghuipharma.com",
    "phone": "86 0571-86963293",
    "contact_name": "CMO/ Senior Vice President of R&D",
    "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email to CMO",
+   "who": "Dr. J.W. Shi, CMO/SVP R&D",
+   "angle": "10th City Clinical Hospital, Minsk is a republican eye centre with 50 eligible TED patients/month and full Phase III infrastructure (5 GCP investigators, ethics, pharmacy, imaging), offering Minghui rapid enrollment acceleration outside the saturated US market.",
+   "opener": "Dear Dr. Shi, Mediogram partners with 10th City Clinical Hospital in Minsk—a 50-bed republican eye centre serving active thyroid eye disease patients at scale (50+ eligible/month). With 5 GCP-certified investigators, on-site ethics approval, and full Phase III capabilities, we can support enrollment expansion for MHB018A beyond your current US sites. We'd welcome a brief discussion on how Eastern European capacity could de-risk your trial timeline. Best regards, [Name], BD Lead, Mediogram",
    "url": "https://clinicaltrials.gov/study/NCT07622108"
   },
   {
@@ -25240,15 +25240,15 @@
     "Thyroid Eye Disease, TED"
    ],
    "posted": "2026-06-02",
-   "summary": "",
+   "summary": "Minghui Pharmaceutical is a Phase III-stage biotech developing immunology-focused therapies; thyroid eye disease is an unmet need in Eastern Europe with strong surgical expertise at our partner site.",
    "email": "jwshi@minghuipharma.com",
    "phone": "86 0571-86963293",
    "contact_name": "CMO/ Senior Vice President of R&D",
    "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Dr. J.W. Shi, CMO/SVP R&D",
+   "angle": "10th City Clinical Hospital in Minsk is a republican eye centre with active TED patient volume, GCP-certified investigators, and in-house imaging/pharmacy—ideal for EU-regulated Phase III expansion beyond US sites.",
+   "opener": "Dear Dr. Shi, Mediogram partners with 10th City Clinical Hospital in Minsk, the leading tertiary eye centre in Belarus, which treats ~50 eligible adult patients monthly and houses 5 GCP-certified investigators across cataract, glaucoma, and anterior segment disease. We understand MHB018A for thyroid eye disease is actively recruiting; we'd welcome a conversation about whether Eastern Europe represents a geographic expansion opportunity for your Phase III programme, leveraging our regulatory, ethics, and clinical-execution capabilities in the region. Best regards, Mediogram BD",
    "url": "https://clinicaltrials.gov/study/NCT07622121"
   },
   {
