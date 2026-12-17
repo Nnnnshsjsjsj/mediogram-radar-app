@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T19:25:20Z",
- "day": "2026-12-16",
+ "updated": "2026-12-17T12:20:01Z",
+ "day": "2026-12-17",
  "tiers": [
   "HOT",
   "WARM",
@@ -28,17 +28,17 @@
   }
  },
  "counts": {
-  "new_leads": 102,
+  "new_leads": 1,
   "hot": 536,
-  "warm": 896,
-  "in_region": 67,
+  "warm": 899,
+  "in_region": 65,
   "device": 892,
-  "drug": 1397,
+  "drug": 1399,
   "ctgov": 2298,
-  "ctis": 359,
+  "ctis": 361,
   "fda": 3,
   "cardiology": 1196,
-  "oncology": 1134,
+  "oncology": 1136,
   "ophthalmology": 330,
   "asia_focus": 1083
  },
@@ -1489,7 +1489,8 @@
    "status": "CTIS status 2",
    "phase": "PHASE2",
    "countries": [
-    "Denmark"
+    "Denmark",
+    "Hungary"
    ],
    "conditions": [
     "Hypercholesterolemia",
@@ -5511,15 +5512,15 @@
    ],
    "asia_focus": true,
    "posted": "2025-06-25",
-   "summary": "",
+   "summary": "MicroPort EP is a Chinese cardiovascular device company launching a cryoablation system for paroxysmal AF and needs experienced CRO partners to run pivotal trials outside China.",
    "email": "hxjj@cd120.com",
    "phone": "028-60660000",
    "contact_name": "Kaijun K Cui, PhD",
    "pi": "Gao Henggan (West China Hospital)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "LinkedIn + direct email to study contact",
+   "who": "Kaijun K Cui (Study Contact, likely Clinical Affairs or Regulatory) + Gao Henggan's team at West China Hospital",
+   "angle": "They're recruiting in China now but will need EU/Eastern European sites and regulatory pathway expertise to commercialize IceMagic globally—Mediogram's RNPC Cardiology in Minsk and Lithuanian entity position us as the natural CRO bridge.",
+   "opener": "Hi Kaijun, We noted MicroPort's IceMagic cryoablation study for PAF launching in China. As a clinical-execution CRO with dedicated arrhythmology expertise, owned high-enrolling sites across Eastern Europe, and EU regulatory infrastructure (Lithuania base), Mediogram is well-positioned to support Phase III expansion or post-approval trials outside China. Would you be open to a brief discussion on geographic strategy? Best, Mediogram BD",
    "url": "https://clinicaltrials.gov/study/NCT07036068"
   },
   {
@@ -5547,15 +5548,15 @@
    ],
    "asia_focus": true,
    "posted": "2023-12-05",
-   "summary": "",
+   "summary": "Hangzhou Dinova is a Chinese medical device company developing a novel focal pulse field ablation system for atrial arrhythmias, and they are actively recruiting for their exploratory trial, making them well-positioned to expand into European markets.",
    "email": "dinova_ep@dnaeps.com",
    "phone": "+8637158680341",
    "contact_name": "Haitao Yang",
    "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Haitao Yang, Study Contact / Clinical Affairs Lead",
+   "angle": "Their China-only trial enrollment can accelerate with Mediogram's high-enrolling Eastern European cardiology sites and established regulatory/ethics pathways for device studies in the EU.",
+   "opener": "Dear Haitao,\n\nMediaogram runs high-enrolling cardiovascular device trials across Eastern Europe (RNPC Cardiology in Minsk, plus partner FIH sites) with established EU regulatory and ethics infrastructure. We noticed your Focal Pulse Ablation trial is currently recruiting in China—we'd like to discuss how our platform could accelerate patient enrollment and generate European data to support your CE mark and commercial expansion. Would you be open to a brief call this week?\n\nBest regards,\nMediaogram BD",
    "url": "https://clinicaltrials.gov/study/NCT06157437"
   },
   {
@@ -5583,15 +5584,15 @@
    ],
    "asia_focus": true,
    "posted": "2025-07-16",
-   "summary": "",
+   "summary": "Suzhou Hengruihongyuan is a Chinese medical device company developing a novel pulsed electric field ablation platform for COPD that requires experienced clinical trial execution in regulated markets outside China to advance regulatory strategy and generate robust efficacy/safety data.",
    "email": "cheneg@srrsh.com",
    "phone": "+86 13588706779",
    "contact_name": "Enguo Chen",
    "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "direct email to study contact + LinkedIn outreach to company clinical/regulatory leadership",
+   "who": "Enguo Chen (Study Contact) + Clinical Operations or Regulatory Affairs Director at Suzhou Hengruihongyuan",
+   "angle": "Mediogram operates EU-regulated cardiovascular and advanced-therapy device trials with FIH/EFS capability and owns regional infrastructure (Minsk RNPC, ethics, imaging QC, regulatory liaisons) ideal for de-risking early-phase PEF-COPD enrollment outside mainland China.",
+   "opener": "Dear Enguo Chen and team – We noted your pulsed electric field ablation trial for COPD is currently recruiting in China. Mediogram specializes in EU-regulated early-stage device studies (FIH/feasibility) with owned clinical sites, regulatory and ethics coordination, and high-enrolling networks across Eastern Europe; we'd welcome a brief call to explore whether a parallel or expanded cohort in our region could accelerate your clinical roadmap and regulatory pathway. Best regards, [Name], BD, Mediogram",
    "url": "https://clinicaltrials.gov/study/NCT07068438"
   },
   {
@@ -5653,15 +5654,15 @@
    ],
    "asia_focus": true,
    "posted": "2023-10-26",
-   "summary": "",
+   "summary": "Peijia Medical is a Chinese medtech company developing a transcatheter aortic valve replacement system and needs experienced clinical trial partners to expand their regulatory footprint beyond China into regulated markets.",
    "email": "renjing@peijiamedical.com",
    "phone": "18550112597",
    "contact_name": "jing ren",
    "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "direct email to study contact + LinkedIn outreach to Peijia Medical's clinical/regulatory leadership",
+   "who": "Jing Ren (study contact) + Clinical Operations or Regulatory Affairs Director at Peijia Medical",
+   "angle": "Their TaurusTrio trial is currently China-only; Eastern European sites with EU regulatory pathway and cardiovascular device trial expertise can accelerate multi-regional enrollment and strengthen global pivotal data.",
+   "opener": "Hi Jing Ren, We noticed Peijia Medical is enrolling the TaurusTrio AR trial and wanted to introduce Mediogram—a clinical-execution partner based in Eastern Europe with established cardiovascular device trial infrastructure (high-enrolling sites, regulatory/ethics pre-clearance, imaging QC, and EU contracting through Lithuania). If you're considering geographic expansion for TaurusTrio, we'd welcome a brief conversation on how we can support your enrollment and regulatory strategy. Best regards, Mediogram BD",
    "url": "https://clinicaltrials.gov/study/NCT06101888"
   },
   {
@@ -5688,15 +5689,15 @@
    ],
    "asia_focus": true,
    "posted": "2023-05-18",
-   "summary": "",
+   "summary": "Shanghai NewMed is a Chinese medical device manufacturer conducting a pivotal TAVI trial in China and likely seeking experienced CRO partnerships to expand enrollment and de-risk regulatory pathways in adjacent markets.",
    "email": "wang_chunyang@newmed.cn",
    "phone": "(86)-21-20788668",
    "contact_name": "Chunyang Wang",
    "pi": "Yaling Han, Professor (Principal coordinating investigator)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Chunyang Wang (Study Contact)",
+   "angle": "Eastern European TAVI sites with cardiovascular device trial expertise and EU regulatory infrastructure can accelerate enrollment and strengthen multi-regional data packages for global market expansion.",
+   "opener": "Dear Chunyang, Mediogram runs high-enrolling cardiovascular device trials across Eastern Europe with established TAVI/structural heart capability and EU regulatory pathways. We noticed Prizvalve Pro is recruiting in China and would welcome a brief call to explore whether Central/Eastern European sites could strengthen your enrollment strategy and global positioning. Best regards, [Name], BD, Mediogram",
    "url": "https://clinicaltrials.gov/study/NCT05864456"
   },
   {
@@ -19979,52 +19980,6 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-516654-22-00"
   },
   {
-   "nct": "2022-500881-80-00",
-   "source": "ctis",
-   "field": "cardiology",
-   "score": 50,
-   "tier": "IN REGION",
-   "modality": "drug",
-   "note": "Already running in Poland — sites likely taken. Shown for awareness, not outreach.",
-   "region_sites": [
-    "Poland"
-   ],
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "title": "A Pivotal Phase 3 Randomized, Placebo-controlled Clinical Study to Evaluate the Efficacy and Safety of the sGC Stimulator Vericiguat/MK-1242 in Adults With Chronic Heart Failure With Reduced Ejection Fraction",
-   "status": "CTIS status 8",
-   "phase": "PHASE3",
-   "countries": [
-    "Austria",
-    "Czechia",
-    "Denmark",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Ireland",
-    "Italy",
-    "Poland",
-    "Spain",
-    "Sweden"
-   ],
-   "conditions": [
-    "Chronic Heart Failure With Reduced Ejection Fraction"
-   ],
-   "asia_countries": [],
-   "asia_focus": false,
-   "posted": "2023-04-26",
-   "summary": "",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2022-500881-80-00"
-  },
-  {
    "nct": "2024-519219-32-00",
    "source": "ctis",
    "field": "cardiology",
@@ -20159,45 +20114,40 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509706-30-00"
   },
   {
-   "nct": "2024-518318-25-00",
+   "nct": "2022-500881-80-00",
    "source": "ctis",
    "field": "cardiology",
    "score": 50,
    "tier": "IN REGION",
    "modality": "drug",
-   "note": "Already running in Lithuania, Poland — sites likely taken. Shown for awareness, not outreach.",
+   "note": "Already running in Poland — sites likely taken. Shown for awareness, not outreach.",
    "region_sites": [
-    "Lithuania",
     "Poland"
    ],
-   "sponsor": "Alnylam Pharmaceuticals Inc.",
-   "title": "HELIOS-B:  A Phase 3, Randomized, Double-blind, Placebo-controlled, Multicenter Study to Evaluate the Efficacy and Safety of Vutrisiran in Patients with Transthyretin Amyloidosis with Cardiomyopathy (ATTR Amyloidosis with Cardiomyopathy)",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "title": "A Pivotal Phase 3 Randomized, Placebo-controlled Clinical Study to Evaluate the Efficacy and Safety of the sGC Stimulator Vericiguat/MK-1242 in Adults With Chronic Heart Failure With Reduced Ejection Fraction",
    "status": "CTIS status 8",
    "phase": "PHASE3",
    "countries": [
     "Austria",
-    "Belgium",
-    "Croatia",
     "Czechia",
     "Denmark",
     "France",
     "Germany",
+    "Greece",
     "Hungary",
     "Ireland",
-    "Lithuania",
-    "Netherlands",
-    "Norway",
+    "Italy",
     "Poland",
-    "Portugal",
     "Spain",
     "Sweden"
    ],
    "conditions": [
-    "Transthyretin Amyloidosis with Cardiomyopathy (ATTR Amyloidosis with Cardiomyopathy)"
+    "Chronic Heart Failure With Reduced Ejection Fraction"
    ],
    "asia_countries": [],
    "asia_focus": false,
-   "posted": "2024-11-18",
+   "posted": "2023-04-26",
    "summary": "",
    "email": "",
    "phone": "",
@@ -20207,7 +20157,7 @@
    "who": "",
    "angle": "",
    "opener": "",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-518318-25-00"
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2022-500881-80-00"
   },
   {
    "nct": "2024-513869-39-00",
@@ -20357,6 +20307,48 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-519917-72-00"
   },
   {
+   "nct": "2022-503072-84-00",
+   "source": "ctis",
+   "field": "cardiology",
+   "score": 50,
+   "tier": "IN REGION",
+   "modality": "drug",
+   "note": "Already running in Poland — sites likely taken. Shown for awareness, not outreach.",
+   "region_sites": [
+    "Poland"
+   ],
+   "sponsor": "Alexion Pharmaceuticals Inc.",
+   "title": "A Phase 3, Double-Blind, Multicenter Study to Evaluate the Efficacy and Safety of CAEL-101 and Plasma Cell Dyscrasia Treatment Versus Placebo and Plasma Cell Dyscrasia Treatment in Plasma Cell Dyscrasia Treatment-Naïve Patients with Mayo Stage IIIa AL Amyloidosis",
+   "status": "CTIS status 5",
+   "phase": "PHASE3",
+   "countries": [
+    "Austria",
+    "Czechia",
+    "France",
+    "Germany",
+    "Greece",
+    "Italy",
+    "Poland",
+    "Spain"
+   ],
+   "conditions": [
+    "stage IIIa cardiac AL amyloidosis"
+   ],
+   "asia_countries": [],
+   "asia_focus": false,
+   "posted": "2024-06-13",
+   "summary": "",
+   "email": "",
+   "phone": "",
+   "contact_name": "",
+   "pi": "",
+   "channel": "",
+   "who": "",
+   "angle": "",
+   "opener": "",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2022-503072-84-00"
+  },
+  {
    "nct": "2024-514434-20-00",
    "source": "ctis",
    "field": "cardiology",
@@ -20448,36 +20440,45 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2022-502316-36-00"
   },
   {
-   "nct": "2022-503072-84-00",
+   "nct": "2024-518318-25-00",
    "source": "ctis",
    "field": "cardiology",
    "score": 50,
    "tier": "IN REGION",
    "modality": "drug",
-   "note": "Already running in Poland — sites likely taken. Shown for awareness, not outreach.",
+   "note": "Already running in Lithuania, Poland — sites likely taken. Shown for awareness, not outreach.",
    "region_sites": [
+    "Lithuania",
     "Poland"
    ],
-   "sponsor": "Alexion Pharmaceuticals Inc.",
-   "title": "A Phase 3, Double-Blind, Multicenter Study to Evaluate the Efficacy and Safety of CAEL-101 and Plasma Cell Dyscrasia Treatment Versus Placebo and Plasma Cell Dyscrasia Treatment in Plasma Cell Dyscrasia Treatment-Naïve Patients with Mayo Stage IIIa AL Amyloidosis",
-   "status": "CTIS status 5",
+   "sponsor": "Alnylam Pharmaceuticals Inc.",
+   "title": "HELIOS-B:  A Phase 3, Randomized, Double-blind, Placebo-controlled, Multicenter Study to Evaluate the Efficacy and Safety of Vutrisiran in Patients with Transthyretin Amyloidosis with Cardiomyopathy (ATTR Amyloidosis with Cardiomyopathy)",
+   "status": "CTIS status 8",
    "phase": "PHASE3",
    "countries": [
     "Austria",
+    "Belgium",
+    "Croatia",
     "Czechia",
+    "Denmark",
     "France",
     "Germany",
-    "Greece",
-    "Italy",
+    "Hungary",
+    "Ireland",
+    "Lithuania",
+    "Netherlands",
+    "Norway",
     "Poland",
-    "Spain"
+    "Portugal",
+    "Spain",
+    "Sweden"
    ],
    "conditions": [
-    "stage IIIa cardiac AL amyloidosis"
+    "Transthyretin Amyloidosis with Cardiomyopathy (ATTR Amyloidosis with Cardiomyopathy)"
    ],
    "asia_countries": [],
    "asia_focus": false,
-   "posted": "2024-06-13",
+   "posted": "2024-11-18",
    "summary": "",
    "email": "",
    "phone": "",
@@ -20487,7 +20488,7 @@
    "who": "",
    "angle": "",
    "opener": "",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2022-503072-84-00"
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-518318-25-00"
   },
   {
    "nct": "2023-506352-24-00",
@@ -20809,52 +20810,6 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2025-520521-21-00"
   },
   {
-   "nct": "2024-514594-21-00",
-   "source": "ctis",
-   "field": "cardiology",
-   "score": 50,
-   "tier": "IN REGION",
-   "modality": "drug",
-   "note": "Already running in Poland — sites likely taken. Shown for awareness, not outreach.",
-   "region_sites": [
-    "Poland"
-   ],
-   "sponsor": "Novartis Pharma AG",
-   "title": "Two part (double-blind inclisiran versus placebo [Year 1] followed by open-label inclisiran [Year 2]]) randomized multicenter study to evaluate safety, tolerability and efficacy of inclisiran in children (6 to less than 12 years) with heterozygous familial hypercholesterolemia and elevated LDL-cholesterol (ORION-20)",
-   "status": "CTIS status 5",
-   "phase": "PHASE3",
-   "countries": [
-    "Austria",
-    "Belgium",
-    "Czechia",
-    "France",
-    "Germany",
-    "Greece",
-    "Hungary",
-    "Italy",
-    "Netherlands",
-    "Poland",
-    "Portugal",
-    "Spain"
-   ],
-   "conditions": [
-    "Heterozygous Familial Hypercholesterolemia"
-   ],
-   "asia_countries": [],
-   "asia_focus": false,
-   "posted": "2025-02-04",
-   "summary": "",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-514594-21-00"
-  },
-  {
    "nct": "2023-507278-41-00",
    "source": "ctis",
    "field": "cardiology",
@@ -20870,6 +20825,7 @@
    "status": "CTIS status 5",
    "phase": "PHASE3",
    "countries": [
+    "Austria",
     "Czechia",
     "France",
     "Germany",
@@ -20900,49 +20856,6 @@
    "angle": "",
    "opener": "",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-507278-41-00"
-  },
-  {
-   "nct": "2022-502781-24-01",
-   "source": "ctis",
-   "field": "cardiology",
-   "score": 50,
-   "tier": "IN REGION",
-   "modality": "drug",
-   "note": "Already running in Poland — sites likely taken. Shown for awareness, not outreach.",
-   "region_sites": [
-    "Poland"
-   ],
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "title": "A Phase 3 Randomized, Placebo-Controlled Clinical Study to Evaluate the Efficacy and Safety of MK-0616 in Reducing Major Adverse Cardiovascular Events in Participants at High Cardiovascular Risk",
-   "status": "CTIS status 5",
-   "phase": "PHASE3",
-   "countries": [
-    "Denmark",
-    "France",
-    "Germany",
-    "Hungary",
-    "Italy",
-    "Netherlands",
-    "Norway",
-    "Poland",
-    "Spain"
-   ],
-   "conditions": [
-    "ASCVD - Atherosclerotic Cardiovascular Disease"
-   ],
-   "asia_countries": [],
-   "asia_focus": false,
-   "posted": "2024-06-03",
-   "summary": "",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2022-502781-24-01"
   },
   {
    "nct": "NCT05712200",
@@ -22013,6 +21926,70 @@
    "angle": "",
    "opener": "",
    "url": "https://clinicaltrials.gov/study/NCT05667493"
+  },
+  {
+   "nct": "NCT03549754",
+   "source": "ctgov",
+   "field": "cardiology",
+   "score": 45,
+   "tier": "IN REGION",
+   "modality": "other",
+   "note": "Already running in Georgia, Kazakhstan, Ukraine — sites likely taken. Shown for awareness, not outreach.",
+   "region_sites": [
+    "Georgia",
+    "Kazakhstan",
+    "Ukraine"
+   ],
+   "sponsor": "AstraZeneca",
+   "title": "iCaReMe Global Registry: Multinational Real-world Evidence in Cardiorenal and Metabolic Diseases",
+   "status": "RECRUITING",
+   "phase": "NA",
+   "countries": [
+    "Brazil",
+    "Chile",
+    "Costa Rica",
+    "Côte d’Ivoire",
+    "Egypt",
+    "Georgia",
+    "Ghana",
+    "Hong Kong",
+    "India",
+    "Iraq",
+    "Kazakhstan",
+    "Kenya",
+    "Malaysia",
+    "Mexico",
+    "Nigeria",
+    "Philippines",
+    "South Africa",
+    "Taiwan",
+    "Ukraine",
+    "United Arab Emirates"
+   ],
+   "conditions": [
+    "Type 2 Diabetes",
+    "Hypertension",
+    "Chronic Kidney Disease"
+   ],
+   "asia_countries": [
+    "Hong Kong",
+    "India",
+    "Malaysia",
+    "Philippines",
+    "Taiwan"
+   ],
+   "asia_focus": false,
+   "posted": "2018-06-08",
+   "summary": "",
+   "email": "information.center@astrazeneca.com",
+   "phone": "1-877-240-9479",
+   "contact_name": "AstraZeneca Clinical Study Information Center",
+   "pi": "Hardik Vasnawala, MD (AstraZeneca)",
+   "channel": "",
+   "who": "",
+   "angle": "",
+   "opener": "",
+   "url": "https://clinicaltrials.gov/study/NCT03549754"
   },
   {
    "nct": "NCT07988006",
@@ -27680,44 +27657,6 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-516598-60-00"
   },
   {
-   "nct": "2026-526573-42-00",
-   "source": "ctis",
-   "field": "oncology",
-   "score": 80,
-   "tier": "WARM",
-   "modality": "drug",
-   "note": "",
-   "region_sites": [],
-   "sponsor": "AbbVie Deutschland GmbH & Co. KG",
-   "title": "A Randomized, Multiregional, Open-Label Phase 3 Clinical Trial of ABBV-1480 Combined with Chemotherapy versus Pembrolizumab Combined with Chemotherapy for the First Line Treatment of Locally Advanced/Metastatic Non-Small Cell Lung Cancer",
-   "status": "CTIS status 2",
-   "phase": "PHASE3",
-   "countries": [
-    "Denmark",
-    "Finland",
-    "France",
-    "Greece",
-    "Netherlands",
-    "Sweden"
-   ],
-   "conditions": [
-    "Non Small Cell Lung Cancer"
-   ],
-   "asia_countries": [],
-   "asia_focus": false,
-   "posted": "2026-12-15",
-   "summary": "",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2026-526573-42-00"
-  },
-  {
    "nct": "2023-505362-28-00",
    "source": "ctis",
    "field": "oncology",
@@ -27750,6 +27689,49 @@
    "angle": "Alexandrov already runs 10+ pharma trials and sits in the geographic gap between your active Hungary/Romania sites—ready to activate immediately for metastatic NSCLC.",
    "opener": "We partner with the N.N. Alexandrov National Cancer Centre in Minsk—40 GCP-certified investigators, full Phase III infrastructure (inpatient, ICU, -80°C biobank, on-site investigational pharmacy), and active in solid tumour oncology. We own all regulatory and ethics legwork. If KEYVIBE-003 needs capacity in Eastern Europe, we can move quickly. Would a brief call on site fit and feasibility make sense? — Mediogram BD",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-505362-28-00"
+  },
+  {
+   "nct": "2026-526573-42-00",
+   "source": "ctis",
+   "field": "oncology",
+   "score": 80,
+   "tier": "WARM",
+   "modality": "drug",
+   "note": "",
+   "region_sites": [],
+   "sponsor": "AbbVie Deutschland GmbH & Co. KG",
+   "title": "A Randomized, Multiregional, Open-Label Phase 3 Clinical Trial of ABBV-1480 Combined with Chemotherapy versus Pembrolizumab Combined with Chemotherapy for the First Line Treatment of Locally Advanced/Metastatic Non-Small Cell Lung Cancer",
+   "status": "CTIS status 2",
+   "phase": "PHASE3",
+   "countries": [
+    "Austria",
+    "Czechia",
+    "Denmark",
+    "Finland",
+    "France",
+    "Greece",
+    "Hungary",
+    "Italy",
+    "Netherlands",
+    "Portugal",
+    "Sweden"
+   ],
+   "conditions": [
+    "Non Small Cell Lung Cancer"
+   ],
+   "asia_countries": [],
+   "asia_focus": false,
+   "posted": "2026-12-15",
+   "summary": "",
+   "email": "",
+   "phone": "",
+   "contact_name": "",
+   "pi": "",
+   "channel": "",
+   "who": "",
+   "angle": "",
+   "opener": "",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2026-526573-42-00"
   },
   {
    "nct": "2024-514771-18-00",
@@ -27860,6 +27842,39 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-506330-73-00"
   },
   {
+   "nct": "2024-518303-21-00",
+   "source": "ctis",
+   "field": "oncology",
+   "score": 80,
+   "tier": "WARM",
+   "modality": "drug",
+   "note": "",
+   "region_sites": [],
+   "sponsor": "Ipsen Bioscience Inc.",
+   "title": "An open-label, randomised, multicentre, phase III study of irinotecan liposome injection, oxaliplatin, 5-fluorouracil/leucovorin versus nab-paclitaxel plus gemcitabine in subjects who have not previously received chemotherapy for metastatic adenocarcinoma of the pancreas",
+   "status": "CTIS status 8",
+   "phase": "PHASE3",
+   "countries": [
+    "Spain"
+   ],
+   "conditions": [
+    "Metastatic Pancreatic Adenocarcinoma"
+   ],
+   "asia_countries": [],
+   "asia_focus": false,
+   "posted": "2024-10-17",
+   "summary": "Alexandrov is a GCP-certified, 40-investigator oncology centre with metastatic disease expertise, inpatient capacity, and imaging/pharmacy infrastructure—exactly positioned for Ipsen's pancreatic Phase III requiring robust chemotherapy administration and safety monitoring.",
+   "email": "",
+   "phone": "",
+   "contact_name": "",
+   "pi": "",
+   "channel": "email to Ipsen clinical operations + trial sponsor contact (via CTIS or Ipsen.com clinical affairs)",
+   "who": "Clinical Trial Manager or Regional Medical Lead (Oncology) at Ipsen Bioscience",
+   "angle": "Alexandrov holds rare metastatic pancreatic disease volume in Eastern Europe with 10+ active industry trials and established sponsor relationships—offering site expansion for the nab-paclitaxel/gemcitabine arm in an underserved geography.",
+   "opener": "We represent N.N. Alexandrov National Cancer Centre (Minsk), a 40-GCP-investigator solid tumour centre actively enrolling metastatic pancreatic cases with on-site ICU, chemotherapy pharmacy, and -80°C biobanking. Given your Phase III pancreatic adenocarcinoma study currently sites only Spain, we'd like to discuss opening a Belarusian site to accelerate recruitment and diversify your Eastern European footprint. May we schedule a brief call with your clinical operations team? — Mediogram BD",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-518303-21-00"
+  },
+  {
    "nct": "2025-523684-38-00",
    "source": "ctis",
    "field": "oncology",
@@ -27897,39 +27912,6 @@
    "angle": "The trial is active in 5 EU countries but notably absent from Belarus—Mediogram can unlock a GCP-certified, 40-investigator pancreatic/metastatic site with existing Phase 3 infrastructure and ethics approval in 6–8 weeks.",
    "opener": "We've identified ASP3082 Phase 3 enrollment opportunity at the N.N. Alexandrov National Cancer Centre in Minsk—40 GCP-certified investigators, established metastatic PDAC patient volume, full on-site pharmacy and imaging, and ethics/regulatory already in place through our EU entity. Would your team like a formal site feasibility package? Best, Mediogram BD",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2025-523684-38-00"
-  },
-  {
-   "nct": "2024-518303-21-00",
-   "source": "ctis",
-   "field": "oncology",
-   "score": 80,
-   "tier": "WARM",
-   "modality": "drug",
-   "note": "",
-   "region_sites": [],
-   "sponsor": "Ipsen Bioscience Inc.",
-   "title": "An open-label, randomised, multicentre, phase III study of irinotecan liposome injection, oxaliplatin, 5-fluorouracil/leucovorin versus nab-paclitaxel plus gemcitabine in subjects who have not previously received chemotherapy for metastatic adenocarcinoma of the pancreas",
-   "status": "CTIS status 8",
-   "phase": "PHASE3",
-   "countries": [
-    "Spain"
-   ],
-   "conditions": [
-    "Metastatic Pancreatic Adenocarcinoma"
-   ],
-   "asia_countries": [],
-   "asia_focus": false,
-   "posted": "2024-10-17",
-   "summary": "Alexandrov is a GCP-certified, 40-investigator oncology centre with metastatic disease expertise, inpatient capacity, and imaging/pharmacy infrastructure—exactly positioned for Ipsen's pancreatic Phase III requiring robust chemotherapy administration and safety monitoring.",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "email to Ipsen clinical operations + trial sponsor contact (via CTIS or Ipsen.com clinical affairs)",
-   "who": "Clinical Trial Manager or Regional Medical Lead (Oncology) at Ipsen Bioscience",
-   "angle": "Alexandrov holds rare metastatic pancreatic disease volume in Eastern Europe with 10+ active industry trials and established sponsor relationships—offering site expansion for the nab-paclitaxel/gemcitabine arm in an underserved geography.",
-   "opener": "We represent N.N. Alexandrov National Cancer Centre (Minsk), a 40-GCP-investigator solid tumour centre actively enrolling metastatic pancreatic cases with on-site ICU, chemotherapy pharmacy, and -80°C biobanking. Given your Phase III pancreatic adenocarcinoma study currently sites only Spain, we'd like to discuss opening a Belarusian site to accelerate recruitment and diversify your Eastern European footprint. May we schedule a brief call with your clinical operations team? — Mediogram BD",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-518303-21-00"
   },
   {
    "nct": "2024-519218-30-00",
@@ -28159,39 +28141,6 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-520014-22-00"
   },
   {
-   "nct": "2024-520006-19-00",
-   "source": "ctis",
-   "field": "oncology",
-   "score": 80,
-   "tier": "WARM",
-   "modality": "drug",
-   "note": "",
-   "region_sites": [],
-   "sponsor": "Presurgy S.L.",
-   "title": "Multicenter clinical trial with medical device associated with a drug in an authorised therapeutic use for the treatment of CVNMI evaluating the efficacy and tolerability of the adyuvant treatment with EMDA-MMC versus standard BCG in patients with high grade CVNMI",
-   "status": "CTIS status 3",
-   "phase": "PHASE4",
-   "countries": [
-    "Spain"
-   ],
-   "conditions": [
-    "Non-muscle invasive bladder cancer"
-   ],
-   "asia_countries": [],
-   "asia_focus": false,
-   "posted": "2025-01-09",
-   "summary": "They're a leading Eastern European oncology center with 40 GCP investigators and established Phase III/IV trial infrastructure, making them ideal for expanding Presurgy's bladder cancer device-drug study beyond Spain.",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "LinkedIn outreach to site PI + email to medical director",
-   "who": "Urology department head or lead investigator in urologic cancers",
-   "angle": "Presurgy's EMDA-MMC bladder cancer trial is Phase IV with an unmet need for rapid patient enrollment across geographies—Alexandrov's dedicated urology cohort and high-grade CVNMI patient volume can accelerate their European footprint.",
-   "opener": "We're opening Mediogram's oncology network in Belarus and see Alexandrov as a natural fit for Presurgy's Phase IV bladder cancer study (EMDA-MMC vs BCG). Your center's urology throughput and GCP track record align with their expansion goals. Are you open to a brief conversation about site feasibility? Best, Mediogram BD",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-520006-19-00"
-  },
-  {
    "nct": "2026-526359-75-00",
    "source": "ctis",
    "field": "oncology",
@@ -28230,6 +28179,39 @@
    "angle": "Alexandrov has active urology-oncology infrastructure (10+ industry trials, ICU, investigational pharmacy, -80°C biobanking) and sits in an underrepresented geography (Belarus) adjacent to your current Eastern European footprint—ideal for patient retention in a durability rollover.",
    "opener": "We partner with the N.N. Alexandrov National Cancer Centre in Minsk—40 GCP-certified investigators with deep urology-oncology experience and proven Phase III/IV trial delivery. For UGN-103 BL013 rollover enrollment, we can activate qualified NMIBC patients and ensure robust long-term follow-up through our embedded regulatory and pharmacy infrastructure. Would you have 15 minutes to explore site fit?",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2026-526359-75-00"
+  },
+  {
+   "nct": "2024-520006-19-00",
+   "source": "ctis",
+   "field": "oncology",
+   "score": 80,
+   "tier": "WARM",
+   "modality": "drug",
+   "note": "",
+   "region_sites": [],
+   "sponsor": "Presurgy S.L.",
+   "title": "Multicenter clinical trial with medical device associated with a drug in an authorised therapeutic use for the treatment of CVNMI evaluating the efficacy and tolerability of the adyuvant treatment with EMDA-MMC versus standard BCG in patients with high grade CVNMI",
+   "status": "CTIS status 3",
+   "phase": "PHASE4",
+   "countries": [
+    "Spain"
+   ],
+   "conditions": [
+    "Non-muscle invasive bladder cancer"
+   ],
+   "asia_countries": [],
+   "asia_focus": false,
+   "posted": "2025-01-09",
+   "summary": "They're a leading Eastern European oncology center with 40 GCP investigators and established Phase III/IV trial infrastructure, making them ideal for expanding Presurgy's bladder cancer device-drug study beyond Spain.",
+   "email": "",
+   "phone": "",
+   "contact_name": "",
+   "pi": "",
+   "channel": "LinkedIn outreach to site PI + email to medical director",
+   "who": "Urology department head or lead investigator in urologic cancers",
+   "angle": "Presurgy's EMDA-MMC bladder cancer trial is Phase IV with an unmet need for rapid patient enrollment across geographies—Alexandrov's dedicated urology cohort and high-grade CVNMI patient volume can accelerate their European footprint.",
+   "opener": "We're opening Mediogram's oncology network in Belarus and see Alexandrov as a natural fit for Presurgy's Phase IV bladder cancer study (EMDA-MMC vs BCG). Your center's urology throughput and GCP track record align with their expansion goals. Are you open to a brief conversation about site feasibility? Best, Mediogram BD",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-520006-19-00"
   },
   {
    "nct": "NCT07214532",
@@ -43542,42 +43524,6 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-511482-11-00"
   },
   {
-   "nct": "2024-517545-13-00",
-   "source": "ctis",
-   "field": "ophthalmology",
-   "score": 80,
-   "tier": "WARM",
-   "modality": "drug",
-   "note": "",
-   "region_sites": [],
-   "sponsor": "F. Hoffmann-La Roche AG",
-   "title": "A Phase IIIb/IV, Multicenter, Randomized, Open-Label, Two-Arm Study to Investigate the Efficacy, Safety, and Durability of Faricimab Administered up to Every 24 Weeks in Patients with Neovascular Age-Related Macular Degeneration (CONSTANCE)",
-   "status": "CTIS status 4",
-   "phase": "PHASE3",
-   "countries": [
-    "France",
-    "Germany",
-    "Italy",
-    "Spain"
-   ],
-   "conditions": [
-    "Neovascular Age-Related Macular Degeneration"
-   ],
-   "asia_countries": [],
-   "asia_focus": false,
-   "posted": "2025-06-03",
-   "summary": "10th City is a republican eye centre with mature infrastructure and GCP expertise in retinal procedures, making it well-positioned for a late-phase nAMD trial requiring specialized imaging and injection capability.",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "Roche Regional Medical Affairs (Eastern Europe/CIS) → Clinical Operations",
-   "who": "Regional Medical Science Liaison or Clinical Trial Manager, Roche Pharma CIS",
-   "angle": "CONSTANCE is actively enrolling in Western Europe with open Phase IIIb slots; Minsk offers rapid patient accrual (50+ eligible/month), established investigator team, and compliant infrastructure to extend the geographic footprint without protocol deviation.",
-   "opener": "We are activating ophthalmology trial capacity at 10th City Clinical Hospital, Minsk—a republican reference centre with 5 GCP investigators, intravitreal injection protocols, and ~50 nAMD-eligible patients monthly. We understand CONSTANCE is recruiting across Europe and would welcome a brief discussion on whether Belarusian sites align with your enrollment strategy. Best to connect with your Clinical Operations or Regional Medical team? Mediogram BD",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-517545-13-00"
-  },
-  {
    "nct": "2023-503666-23-00",
    "source": "ctis",
    "field": "ophthalmology",
@@ -43613,6 +43559,42 @@
    "angle": "Eastern European expansion opportunity: ASCENT is live in 5 EU countries but underrepresented in Balkans/CIS; Minsk site offers -80°C storage, inpatient capacity, and investigator depth for gene therapy follow-up without competing infrastructure.",
    "opener": "We are Mediogram, a clinical-execution partner expanding ophthalmology capacity into Eastern Europe. 10th City Clinical Hospital in Minsk—the republican eye centre—has opened for Phase III trials and meets ASCENT requirements: 50+ nAMD-eligible patients/month, 5 GCP-certified investigators, on-site pharmacy, imaging, and -80°C storage. We manage regulatory, ethics, and logistics locally (via our EU entity). Would you have capacity to discuss site activation for geographic diversification? Best, [Name], BD Lead, Mediogram",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-503666-23-00"
+  },
+  {
+   "nct": "2024-517545-13-00",
+   "source": "ctis",
+   "field": "ophthalmology",
+   "score": 80,
+   "tier": "WARM",
+   "modality": "drug",
+   "note": "",
+   "region_sites": [],
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "title": "A Phase IIIb/IV, Multicenter, Randomized, Open-Label, Two-Arm Study to Investigate the Efficacy, Safety, and Durability of Faricimab Administered up to Every 24 Weeks in Patients with Neovascular Age-Related Macular Degeneration (CONSTANCE)",
+   "status": "CTIS status 4",
+   "phase": "PHASE3",
+   "countries": [
+    "France",
+    "Germany",
+    "Italy",
+    "Spain"
+   ],
+   "conditions": [
+    "Neovascular Age-Related Macular Degeneration"
+   ],
+   "asia_countries": [],
+   "asia_focus": false,
+   "posted": "2025-06-03",
+   "summary": "10th City is a republican eye centre with mature infrastructure and GCP expertise in retinal procedures, making it well-positioned for a late-phase nAMD trial requiring specialized imaging and injection capability.",
+   "email": "",
+   "phone": "",
+   "contact_name": "",
+   "pi": "",
+   "channel": "Roche Regional Medical Affairs (Eastern Europe/CIS) → Clinical Operations",
+   "who": "Regional Medical Science Liaison or Clinical Trial Manager, Roche Pharma CIS",
+   "angle": "CONSTANCE is actively enrolling in Western Europe with open Phase IIIb slots; Minsk offers rapid patient accrual (50+ eligible/month), established investigator team, and compliant infrastructure to extend the geographic footprint without protocol deviation.",
+   "opener": "We are activating ophthalmology trial capacity at 10th City Clinical Hospital, Minsk—a republican reference centre with 5 GCP investigators, intravitreal injection protocols, and ~50 nAMD-eligible patients monthly. We understand CONSTANCE is recruiting across Europe and would welcome a brief discussion on whether Belarusian sites align with your enrollment strategy. Best to connect with your Clinical Operations or Regional Medical team? Mediogram BD",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-517545-13-00"
   },
   {
    "nct": "2024-511665-11-00",
@@ -44272,15 +44254,15 @@
    ],
    "asia_focus": true,
    "posted": "2026-05-14",
-   "summary": "",
+   "summary": "Alcon is a global ophthalmic device leader actively recruiting for a Phase NA trifocal IOL trial across three countries, and 10th City Clinical Hospital's cataract surgery volume and GCP infrastructure make it a natural fit for expansion into Eastern Europe.",
    "email": "alcon.medinf@alcon.com",
    "phone": "1-888-451-3937",
    "contact_name": "Alcon Call Center",
    "pi": "Clinical Trial Lead, Surgical (Alcon Research, LLC)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Clinical Trial Lead, Surgical at Alcon Research",
+   "angle": "10th City's republican eye centre status, 50+ monthly cataract patients, and 5 GCP-certified investigators position Minsk as an underrepresented geography for Alcon's trifocal IOL recruitment.",
+   "opener": "We're opening 10th City Clinical Hospital in Minsk as a clinical-execution partner and noticed your trifocal IOL study is recruiting across Australia, India, and Philippines—notably absent from Eastern Europe. We have 50+ eligible cataract patients monthly, full surgical infrastructure, local regulatory/ethics ownership, and can activate within 90 days. Would you be open to a brief call to discuss site feasibility?",
    "url": "https://clinicaltrials.gov/study/NCT07587138"
   },
   {
@@ -44309,15 +44291,15 @@
    "asia_countries": [],
    "asia_focus": false,
    "posted": "2023-07-21",
-   "summary": "",
+   "summary": "10th City Clinical Hospital is a republican eye centre in Minsk with high-volume cataract surgery capacity, GCP-certified investigators, and full on-site infrastructure ideally suited for device trials in adults with presbyopia and cataract.",
    "email": "",
    "phone": "",
    "contact_name": "",
    "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "LinkedIn outreach to Z Optics clinical operations leadership, followed by email to clinical.operations@zoptics.com",
+   "who": "Clinical Operations Manager or Head of Clinical Affairs at Z Optics",
+   "angle": "Their IOL device trial is currently recruiting across Western Europe; Mediogram can rapidly activate a Belarusian site with ~50 cataract patients/month and established regulatory/ethics pathways through EU contracting.",
+   "opener": "We noted your IOL virtual aperture trial is recruiting across Portugal, Spain, and Switzerland. Mediogram operates 10th City Clinical Hospital in Minsk—Belarus's leading eye centre—with 50+ eligible cataract/presbyopia patients monthly, 5 GCP investigators, and full surgical/imaging/pharmacy infrastructure. We'd welcome a brief call to explore whether geographic and patient-population diversification might strengthen your enrollment. Best, [Name], BD, Mediogram",
    "url": "https://clinicaltrials.gov/study/NCT05955846"
   },
   {
@@ -44342,15 +44324,15 @@
    "asia_countries": [],
    "asia_focus": false,
    "posted": "2026-09-17",
-   "summary": "",
+   "summary": "ScopeXR is developing an Apple Vision Pro-based surgical visualization system for cataract procedures and needs international pilot sites to demonstrate feasibility beyond their current US-only recruitment.",
    "email": "eric@scopeXR.com",
    "phone": "6319573355",
    "contact_name": "Kathy Lemier",
    "pi": "Eric Rosenberg (ScopeXR)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email to study contact",
+   "who": "Kathy Lemier (study contact) cc: Eric Rosenberg",
+   "angle": "10th City's high-volume cataract program (50+/month) and 5 GCP-certified investigators can accelerate their pilot's usability data while validating the device in a different healthcare system.",
+   "opener": "Hi Kathy, We're Mediogram, a clinical-execution partner with strong ophthalmology capabilities in Eastern Europe. We've reviewed your Vision Pro intraoperative visualization pilot and believe 10th City Clinical Hospital in Minsk—a republican eye centre performing 50+ cataract surgeries monthly with established GCP infrastructure—could meaningfully strengthen your feasibility dataset. Would you be open to a brief call to explore site fit? Best, Mediogram BD",
    "url": "https://clinicaltrials.gov/study/NCT07825337"
   },
   {
@@ -44377,15 +44359,15 @@
    ],
    "asia_focus": true,
    "posted": "2026-03-12",
-   "summary": "",
+   "summary": "ForSight Robotics is developing an AI-assisted robotic platform for cataract surgery and needs sites in emerging markets to expand their clinical evidence base beyond their current Philippines footprint.",
    "email": "merav.gat@forsightrobotics.com",
    "phone": "+972547800259",
    "contact_name": "Merav Gat, M.Sc., MBA",
    "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "direct email to study contact",
+   "who": "Merav Gat, Clinical/Regulatory Lead",
+   "angle": "10th City as a regional hub to accelerate JASPER enrollment in a high-volume cataract centre with existing robotic-surgery readiness (imaging, theatre infrastructure, GCP investigators).",
+   "opener": "Merav, we operate 10th City Clinical Hospital in Minsk—the republican eye centre performing ~600 cataract procedures annually with 5 GCP-certified investigators and full surgical infrastructure. We're interested in discussing whether JASPER enrollment could expand into Eastern Europe as you scale beyond your Philippines site. Would you be open to a brief call to explore fit?",
    "url": "https://clinicaltrials.gov/study/NCT07468409"
   },
   {
@@ -44410,15 +44392,15 @@
    "asia_countries": [],
    "asia_focus": false,
    "posted": "2024-06-06",
-   "summary": "",
+   "summary": "Cutting Edge SAS is running a European device trial for a premium cataract IOL and needs to expand their recruiting footprint beyond France to meet enrollment targets.",
    "email": "line.bettinelli@bausch.com",
    "phone": "0619530701",
    "contact_name": "Line Bettinelli, OD",
    "pi": "Alain Saad, MD (Hôpital Fondation Adolphe de Rothschild)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "email",
+   "who": "Line Bettinelli, OD (Study Contact)",
+   "angle": "10th City's high cataract volume (~50/month), GCP infrastructure, and EU-compliant setup can accelerate enrollment while maintaining the rigorous device-performance endpoints this study demands.",
+   "opener": "Hi Line,\n\nMediaogram operates 10th City Clinical Hospital in Minsk—the republican eye centre with ~50 cataract cases monthly and 5 GCP-certified investigators. We've seen strong device-trial demand in our region and believe your LuxHighAdd IOL study would benefit from an Eastern European satellite site with established regulatory and ethics pathways through our Lithuanian entity.\n\nWould a brief call make sense to explore site fit?\n\nBest,\nMediaogram BD",
    "url": "https://clinicaltrials.gov/study/NCT06446817"
   },
   {
@@ -48261,46 +48243,6 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509197-35-00"
   },
   {
-   "nct": "2023-507217-10-00",
-   "source": "ctis",
-   "field": "ophthalmology",
-   "score": 60,
-   "tier": "WATCH",
-   "modality": "drug",
-   "note": "",
-   "region_sites": [
-    "Poland"
-   ],
-   "sponsor": "Viridian Therapeutics Inc.",
-   "title": "A randomized, double-masked, placebo-controlled safety, tolerability, and efficacy study of VRDN-001, a humanized monoclonal antibody directed against the IGF-1 receptor, in participants with chronic thyroid eye disease (TED)",
-   "status": "CTIS status 8",
-   "phase": "PHASE3",
-   "countries": [
-    "France",
-    "Germany",
-    "Hungary",
-    "Italy",
-    "Poland",
-    "Spain"
-   ],
-   "conditions": [
-    "Thyroid eye disease"
-   ],
-   "asia_countries": [],
-   "asia_focus": false,
-   "posted": "2024-04-02",
-   "summary": "",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-507217-10-00"
-  },
-  {
    "nct": "2023-507350-33-00",
    "source": "ctis",
    "field": "ophthalmology",
@@ -48343,7 +48285,7 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-507350-33-00"
   },
   {
-   "nct": "2024-512650-21-00",
+   "nct": "2023-507217-10-00",
    "source": "ctis",
    "field": "ophthalmology",
    "score": 60,
@@ -48351,28 +48293,26 @@
    "modality": "drug",
    "note": "",
    "region_sites": [
-    "Latvia",
     "Poland"
    ],
-   "sponsor": "Immunovant Sciences GmbH",
-   "title": "An Open-label Extension Study for Participants who Completed Study IMVT-1401-3201 or Study IMVT-1401-3202 to Assess the Efficacy and Safety of Batoclimab for the Treatment of Thyroid Eye Disease (TED)",
+   "sponsor": "Viridian Therapeutics Inc.",
+   "title": "A randomized, double-masked, placebo-controlled safety, tolerability, and efficacy study of VRDN-001, a humanized monoclonal antibody directed against the IGF-1 receptor, in participants with chronic thyroid eye disease (TED)",
    "status": "CTIS status 8",
    "phase": "PHASE3",
    "countries": [
-    "Belgium",
+    "France",
+    "Germany",
     "Hungary",
     "Italy",
-    "Latvia",
     "Poland",
-    "Slovakia",
     "Spain"
    ],
    "conditions": [
-    "Thyroid Eye Disease (TED)"
+    "Thyroid eye disease"
    ],
    "asia_countries": [],
    "asia_focus": false,
-   "posted": "2024-07-15",
+   "posted": "2024-04-02",
    "summary": "",
    "email": "",
    "phone": "",
@@ -48382,7 +48322,7 @@
    "who": "",
    "angle": "",
    "opener": "",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-512650-21-00"
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-507217-10-00"
   },
   {
    "nct": "2024-512649-18-00",
@@ -48423,6 +48363,48 @@
    "angle": "",
    "opener": "",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-512649-18-00"
+  },
+  {
+   "nct": "2024-512650-21-00",
+   "source": "ctis",
+   "field": "ophthalmology",
+   "score": 60,
+   "tier": "WATCH",
+   "modality": "drug",
+   "note": "",
+   "region_sites": [
+    "Latvia",
+    "Poland"
+   ],
+   "sponsor": "Immunovant Sciences GmbH",
+   "title": "An Open-label Extension Study for Participants who Completed Study IMVT-1401-3201 or Study IMVT-1401-3202 to Assess the Efficacy and Safety of Batoclimab for the Treatment of Thyroid Eye Disease (TED)",
+   "status": "CTIS status 8",
+   "phase": "PHASE3",
+   "countries": [
+    "Belgium",
+    "Hungary",
+    "Italy",
+    "Latvia",
+    "Poland",
+    "Slovakia",
+    "Spain"
+   ],
+   "conditions": [
+    "Thyroid Eye Disease (TED)"
+   ],
+   "asia_countries": [],
+   "asia_focus": false,
+   "posted": "2024-07-15",
+   "summary": "",
+   "email": "",
+   "phone": "",
+   "contact_name": "",
+   "pi": "",
+   "channel": "",
+   "who": "",
+   "angle": "",
+   "opener": "",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-512650-21-00"
   },
   {
    "nct": "NCT07982676",
