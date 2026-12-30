@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T14:30:46Z",
- "day": "2026-12-29",
+ "updated": "2026-12-30T13:37:16Z",
+ "day": "2026-12-30",
  "tiers": [
   "HOT",
   "WARM",
@@ -28,17 +28,17 @@
   }
  },
  "counts": {
-  "new_leads": 5,
+  "new_leads": 0,
   "hot": 543,
   "warm": 903,
   "in_region": 66,
   "device": 899,
-  "drug": 1406,
+  "drug": 1405,
   "ctgov": 2308,
-  "ctis": 362,
+  "ctis": 361,
   "fda": 3,
   "cardiology": 1218,
-  "oncology": 1124,
+  "oncology": 1123,
   "ophthalmology": 331,
   "asia_focus": 1088
  },
@@ -19823,7 +19823,7 @@
    ],
    "sponsor": "Novo Nordisk A/S",
    "title": "ATHENA: Effects of ziltivekimab versus placebo on heart failure symptoms and physical function in patients with heart failure with mildly reduced or preserved ejection fraction and systemic inflammation",
-   "status": "CTIS status 5",
+   "status": "CTIS status 8",
    "phase": "PHASE3",
    "countries": [
     "Bulgaria",
