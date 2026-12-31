@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T13:37:16Z",
- "day": "2026-12-30",
+ "updated": "2026-12-31T13:53:19Z",
+ "day": "2026-12-31",
  "tiers": [
   "HOT",
   "WARM",
@@ -33,12 +33,12 @@
   "warm": 903,
   "in_region": 66,
   "device": 899,
-  "drug": 1405,
+  "drug": 1407,
   "ctgov": 2308,
-  "ctis": 361,
+  "ctis": 363,
   "fda": 3,
-  "cardiology": 1218,
-  "oncology": 1123,
+  "cardiology": 1219,
+  "oncology": 1124,
   "ophthalmology": 331,
   "asia_focus": 1088
  },
@@ -20047,51 +20047,6 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2022-500881-80-00"
   },
   {
-   "nct": "2023-509706-30-00",
-   "source": "ctis",
-   "field": "cardiology",
-   "score": 50,
-   "tier": "IN REGION",
-   "modality": "drug",
-   "note": "Already running in Poland — sites likely taken. Shown for awareness, not outreach.",
-   "region_sites": [
-    "Poland"
-   ],
-   "sponsor": "Boehringer Ingelheim International GmbH",
-   "title": "EASi-HF Preserved – A Phase III double-blind, randomised, parallel-group superiority trial to evaluate efficacy and safety of the combined use of oral vicadrostat (BI 690517) and empagliflozin compared with placebo and empagliflozin in participants with symptomatic heart failure (HF: NYHA II-IV) and left ventricular ejection fraction (LVEF) ≥40%",
-   "status": "CTIS status 4",
-   "phase": "PHASE3",
-   "countries": [
-    "Belgium",
-    "Bulgaria",
-    "Czechia",
-    "Germany",
-    "Hungary",
-    "Italy",
-    "Netherlands",
-    "Poland",
-    "Romania",
-    "Slovenia",
-    "Spain"
-   ],
-   "conditions": [
-    "Heart failure (HF)"
-   ],
-   "asia_countries": [],
-   "asia_focus": false,
-   "posted": "2024-09-10",
-   "summary": "",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509706-30-00"
-  },
-  {
    "nct": "2023-508162-15-00",
    "source": "ctis",
    "field": "cardiology",
@@ -20139,6 +20094,51 @@
    "angle": "",
    "opener": "",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-508162-15-00"
+  },
+  {
+   "nct": "2023-509706-30-00",
+   "source": "ctis",
+   "field": "cardiology",
+   "score": 50,
+   "tier": "IN REGION",
+   "modality": "drug",
+   "note": "Already running in Poland — sites likely taken. Shown for awareness, not outreach.",
+   "region_sites": [
+    "Poland"
+   ],
+   "sponsor": "Boehringer Ingelheim International GmbH",
+   "title": "EASi-HF Preserved – A Phase III double-blind, randomised, parallel-group superiority trial to evaluate efficacy and safety of the combined use of oral vicadrostat (BI 690517) and empagliflozin compared with placebo and empagliflozin in participants with symptomatic heart failure (HF: NYHA II-IV) and left ventricular ejection fraction (LVEF) ≥40%",
+   "status": "CTIS status 4",
+   "phase": "PHASE3",
+   "countries": [
+    "Belgium",
+    "Bulgaria",
+    "Czechia",
+    "Germany",
+    "Hungary",
+    "Italy",
+    "Netherlands",
+    "Poland",
+    "Romania",
+    "Slovenia",
+    "Spain"
+   ],
+   "conditions": [
+    "Heart failure (HF)"
+   ],
+   "asia_countries": [],
+   "asia_focus": false,
+   "posted": "2024-09-10",
+   "summary": "",
+   "email": "",
+   "phone": "",
+   "contact_name": "",
+   "pi": "",
+   "channel": "",
+   "who": "",
+   "angle": "",
+   "opener": "",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509706-30-00"
   },
   {
    "nct": "2024-519219-32-00",
@@ -27615,40 +27615,6 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-507448-36-00"
   },
   {
-   "nct": "2023-505362-28-00",
-   "source": "ctis",
-   "field": "oncology",
-   "score": 80,
-   "tier": "WARM",
-   "modality": "drug",
-   "note": "",
-   "region_sites": [],
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "title": "A Phase 3, Multicenter, Randomized, Double-Blind Study of MK-7684 with Pembrolizumab as a Coformulation (MK-7684A) Versus Pembrolizumab Monotherapy as First Line Treatment for Participants With PD-L1 Positive Metastatic Non-Small Cell Lung Cancer (KEYVIBE-003)",
-   "status": "CTIS status 8",
-   "phase": "PHASE3",
-   "countries": [
-    "Hungary",
-    "Romania"
-   ],
-   "conditions": [
-    "Stage IV non small-cell lung cancer"
-   ],
-   "asia_countries": [],
-   "asia_focus": false,
-   "posted": "2023-10-23",
-   "summary": "The Alexandrov Centre is a GCP-certified, 40-investigator oncology hub with active industry trial experience and full on-site infrastructure (pharmacy, imaging, ICU, biobanking) that directly matches Merck's need for lung cancer sites in Eastern Europe.",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "LinkedIn to Merck oncology medical affairs lead + parallel email to KEYVIBE-003 regional coordinator",
-   "who": "Merck Oncology Medical Affairs Manager (Central/Eastern Europe) or KEYVIBE-003 Study Operations Lead",
-   "angle": "Alexandrov already runs 10+ pharma trials and sits in the geographic gap between your active Hungary/Romania sites—ready to activate immediately for metastatic NSCLC.",
-   "opener": "We partner with the N.N. Alexandrov National Cancer Centre in Minsk—40 GCP-certified investigators, full Phase III infrastructure (inpatient, ICU, -80°C biobank, on-site investigational pharmacy), and active in solid tumour oncology. We own all regulatory and ethics legwork. If KEYVIBE-003 needs capacity in Eastern Europe, we can move quickly. Would a brief call on site fit and feasibility make sense? — Mediogram BD",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-505362-28-00"
-  },
-  {
    "nct": "2024-516598-60-00",
    "source": "ctis",
    "field": "oncology",
@@ -27682,6 +27648,40 @@
    "angle": "SAPPHIRE is currently recruiting across only 3 Western European countries—adding a high-capacity, GCP-certified Eastern European lung oncology centre would accelerate enrollment and diversify your geographic footprint in an underexplored region.",
    "opener": "We partner with the N.N. Alexandrov National Cancer Centre in Minsk—a 40-investigator GCP-certified lung oncology hub with proven Phase 3 execution (10+ industry trials, dedicated investigational pharmacy, -80°C storage, and on-site ethics). Given SAPPHIRE's patient population and current site geography, we'd like to explore adding the Alexandrov Centre as a recruitment partner. Would you have 20 minutes to discuss fit? — Mediogram BD",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2024-516598-60-00"
+  },
+  {
+   "nct": "2023-505362-28-00",
+   "source": "ctis",
+   "field": "oncology",
+   "score": 80,
+   "tier": "WARM",
+   "modality": "drug",
+   "note": "",
+   "region_sites": [],
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "title": "A Phase 3, Multicenter, Randomized, Double-Blind Study of MK-7684 with Pembrolizumab as a Coformulation (MK-7684A) Versus Pembrolizumab Monotherapy as First Line Treatment for Participants With PD-L1 Positive Metastatic Non-Small Cell Lung Cancer (KEYVIBE-003)",
+   "status": "CTIS status 8",
+   "phase": "PHASE3",
+   "countries": [
+    "Hungary",
+    "Romania"
+   ],
+   "conditions": [
+    "Stage IV non small-cell lung cancer"
+   ],
+   "asia_countries": [],
+   "asia_focus": false,
+   "posted": "2023-10-23",
+   "summary": "The Alexandrov Centre is a GCP-certified, 40-investigator oncology hub with active industry trial experience and full on-site infrastructure (pharmacy, imaging, ICU, biobanking) that directly matches Merck's need for lung cancer sites in Eastern Europe.",
+   "email": "",
+   "phone": "",
+   "contact_name": "",
+   "pi": "",
+   "channel": "LinkedIn to Merck oncology medical affairs lead + parallel email to KEYVIBE-003 regional coordinator",
+   "who": "Merck Oncology Medical Affairs Manager (Central/Eastern Europe) or KEYVIBE-003 Study Operations Lead",
+   "angle": "Alexandrov already runs 10+ pharma trials and sits in the geographic gap between your active Hungary/Romania sites—ready to activate immediately for metastatic NSCLC.",
+   "opener": "We partner with the N.N. Alexandrov National Cancer Centre in Minsk—40 GCP-certified investigators, full Phase III infrastructure (inpatient, ICU, -80°C biobank, on-site investigational pharmacy), and active in solid tumour oncology. We own all regulatory and ethics legwork. If KEYVIBE-003 needs capacity in Eastern Europe, we can move quickly. Would a brief call on site fit and feasibility make sense? — Mediogram BD",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-505362-28-00"
   },
   {
    "nct": "2024-514771-18-00",
