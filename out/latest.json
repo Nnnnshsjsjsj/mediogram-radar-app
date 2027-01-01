@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T13:53:19Z",
- "day": "2026-12-31",
+ "updated": "2027-01-01T14:27:02Z",
+ "day": "2027-01-01",
  "tiers": [
   "HOT",
   "WARM",
@@ -30,15 +30,15 @@
  "counts": {
   "new_leads": 0,
   "hot": 543,
-  "warm": 903,
+  "warm": 902,
   "in_region": 66,
   "device": 899,
-  "drug": 1407,
+  "drug": 1406,
   "ctgov": 2308,
-  "ctis": 363,
+  "ctis": 362,
   "fda": 3,
   "cardiology": 1219,
-  "oncology": 1124,
+  "oncology": 1123,
   "ophthalmology": 331,
   "asia_focus": 1088
  },
@@ -20047,6 +20047,51 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2022-500881-80-00"
   },
   {
+   "nct": "2023-509706-30-00",
+   "source": "ctis",
+   "field": "cardiology",
+   "score": 50,
+   "tier": "IN REGION",
+   "modality": "drug",
+   "note": "Already running in Poland — sites likely taken. Shown for awareness, not outreach.",
+   "region_sites": [
+    "Poland"
+   ],
+   "sponsor": "Boehringer Ingelheim International GmbH",
+   "title": "EASi-HF Preserved – A Phase III double-blind, randomised, parallel-group superiority trial to evaluate efficacy and safety of the combined use of oral vicadrostat (BI 690517) and empagliflozin compared with placebo and empagliflozin in participants with symptomatic heart failure (HF: NYHA II-IV) and left ventricular ejection fraction (LVEF) ≥40%",
+   "status": "CTIS status 4",
+   "phase": "PHASE3",
+   "countries": [
+    "Belgium",
+    "Bulgaria",
+    "Czechia",
+    "Germany",
+    "Hungary",
+    "Italy",
+    "Netherlands",
+    "Poland",
+    "Romania",
+    "Slovenia",
+    "Spain"
+   ],
+   "conditions": [
+    "Heart failure (HF)"
+   ],
+   "asia_countries": [],
+   "asia_focus": false,
+   "posted": "2024-09-10",
+   "summary": "",
+   "email": "",
+   "phone": "",
+   "contact_name": "",
+   "pi": "",
+   "channel": "",
+   "who": "",
+   "angle": "",
+   "opener": "",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509706-30-00"
+  },
+  {
    "nct": "2023-508162-15-00",
    "source": "ctis",
    "field": "cardiology",
@@ -20094,51 +20139,6 @@
    "angle": "",
    "opener": "",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-508162-15-00"
-  },
-  {
-   "nct": "2023-509706-30-00",
-   "source": "ctis",
-   "field": "cardiology",
-   "score": 50,
-   "tier": "IN REGION",
-   "modality": "drug",
-   "note": "Already running in Poland — sites likely taken. Shown for awareness, not outreach.",
-   "region_sites": [
-    "Poland"
-   ],
-   "sponsor": "Boehringer Ingelheim International GmbH",
-   "title": "EASi-HF Preserved – A Phase III double-blind, randomised, parallel-group superiority trial to evaluate efficacy and safety of the combined use of oral vicadrostat (BI 690517) and empagliflozin compared with placebo and empagliflozin in participants with symptomatic heart failure (HF: NYHA II-IV) and left ventricular ejection fraction (LVEF) ≥40%",
-   "status": "CTIS status 4",
-   "phase": "PHASE3",
-   "countries": [
-    "Belgium",
-    "Bulgaria",
-    "Czechia",
-    "Germany",
-    "Hungary",
-    "Italy",
-    "Netherlands",
-    "Poland",
-    "Romania",
-    "Slovenia",
-    "Spain"
-   ],
-   "conditions": [
-    "Heart failure (HF)"
-   ],
-   "asia_countries": [],
-   "asia_focus": false,
-   "posted": "2024-09-10",
-   "summary": "",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509706-30-00"
   },
   {
    "nct": "2024-519219-32-00",
@@ -22979,15 +22979,15 @@
    "asia_countries": [],
    "asia_focus": false,
    "posted": "2026-12-15",
-   "summary": "",
+   "summary": "New Phase Ltd. is developing a novel magnetic nanoparticle hyperthermia device for treatment-resistant metastatic cancers (ovarian, liver, GI) where the Alexandrov Centre has deep oncology expertise and infrastructure to support early-stage device trials.",
    "email": "clinicalstudy@newphase.co.il",
    "phone": "+972-3-6798687",
    "contact_name": "New Phase Clinical Team",
    "pi": "Scott C Lester, MD (Mayo Clinic, Rochester, MN)",
-   "channel": "",
-   "who": "",
-   "angle": "",
-   "opener": "",
+   "channel": "Email to clinical study contact with LinkedIn profile research of New Phase leadership",
+   "who": "New Phase Clinical Team lead (clinicalstudy@newphase.co.il) + attempt to identify VP Clinical Operations or Chief Medical Officer via company website/LinkedIn",
+   "angle": "Alexandrov's 40 GCP investigators and existing metastatic disease population (especially platinum-resistant ovarian and HCC cases) align with Sarah System's target indications, and Mediogram's EU regulatory pathway via Lithuania positions New Phase for streamlined protocol approval in an expansion market.",
+   "opener": "Dear New Phase Clinical Team, We are Mediogram, a clinical-execution partner expanding oncology capacity in Eastern Europe. The N.N. Alexandrov National Cancer Centre in Minsk—with 40 GCP-certified investigators, established metastatic disease cohorts (ovarian, liver, GI), and full device-trial infrastructure (ICU, imaging, investigational pharmacy, ethics approval)—is well-positioned as a Phase trial site for the Sarah Nanotechnology System. We manage local regulatory, ethics, and logistics through our EU entity in Lithuania. Would you welcome a brief conversation about site feasibility and timeline? Best regards, Mediogram BD",
    "url": "https://clinicaltrials.gov/study/NCT07994428"
   },
   {
@@ -27366,42 +27366,6 @@
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-509598-22-01"
   },
   {
-   "nct": "2024-516734-35-00",
-   "source": "ctis",
-   "field": "oncology",
-   "score": 80,
-   "tier": "WARM",
-   "modality": "drug",
-   "note": "",
-   "region_sites": [
-    "Poland"
-   ],
-   "sponsor": "WSG Women's Cancer Study Group GmbH",
-   "title": "NeoAdjuvant Dynamic marker - Adjusted Personalized Therapy comparing sacituzumab govitecan+pembrolizumab vs. SoC chemotherapy in clinical stage II-III, triple-negative early breast cancer (ADAPT-TN-IV)",
-   "status": "CTIS status 3",
-   "phase": "PHASE3",
-   "countries": [
-    "Germany",
-    "Poland"
-   ],
-   "conditions": [
-    "triple-negative early breast cancer"
-   ],
-   "asia_countries": [],
-   "asia_focus": false,
-   "posted": "2026-05-15",
-   "summary": "WSG is a German academic oncology research group running a Phase III neoadjuvant breast cancer trial with immunotherapy combinations, and the Alexandrov Centre's 40 GCP investigators and solid tumour expertise make it an ideal site to expand their current Germany-Poland footprint into Eastern Europe.",
-   "email": "",
-   "phone": "",
-   "contact_name": "",
-   "pi": "",
-   "channel": "Email to WSG trial operations/site development lead via LinkedIn or CTIS sponsor contact lookup",
-   "who": "Clinical Operations Manager or Site Development Lead at WSG",
-   "angle": "The Alexandrov Centre offers immediate Phase III capacity in a GCP-compliant, high-volume breast cancer centre with 40 certified investigators and existing industry trial infrastructure—closing a geographic gap between your current German/Polish sites and accessing Eastern European triple-negative breast cancer population.",
-   "opener": "We're Mediogram, a clinical-execution partner in Eastern Europe, and we've built a partnership with the N.N. Alexandrov National Cancer Centre in Minsk—a 40-investigator, GCP-certified solid-tumour centre with active industry trial experience and full inpatient/imaging/pharmacy infrastructure. We believe they're a strong fit for ADAPT-TN-IV's neoadjuvant cohort. Would you be open to a brief call to discuss site activation?",
-   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-516734-35-00"
-  },
-  {
    "nct": "2024-515604-39-00",
    "source": "ctis",
    "field": "oncology",
@@ -30750,6 +30714,44 @@
    "angle": "APRILIAH is already running in neighbouring Poland and Romania—Minsk offers Aprogen an immediate geographic expansion with established GCP capability and no new regulatory burden (Mediogram manages ethics and CRO interface through EU entity).",
    "opener": "We've identified N.N. Alexandrov as a high-capacity fit for APRILIAH expansion into Belarus—40 certified investigators, active HER2+ breast cancer portfolio, and full Phase III infrastructure (investigational pharmacy, biobanking, ICU). Mediogram owns all local regulatory and ethics pathways, and we contract through our Lithuanian EU entity to simplify sponsor workflows. Could we discuss site activation timeline for your next cohort?",
    "url": "https://euclinicaltrials.eu/ctis-public/view/2023-506975-83-00"
+  },
+  {
+   "nct": "2024-512279-10-00",
+   "source": "ctis",
+   "field": "oncology",
+   "score": 70,
+   "tier": "WARM",
+   "modality": "drug",
+   "note": "",
+   "region_sites": [],
+   "sponsor": "Gilead Sciences Inc.",
+   "title": "A Randomized, Open-label, Phase 3 Study of Adjuvant Sacituzumab Govitecan and Pembrolizumab Versus Treatment of Physician’s Choice in Patients With Triple Negative Breast Cancer Who Have Residual Invasive Disease After Surgery and Neoadjuvant Therapy",
+   "status": "CTIS status 4",
+   "phase": "PHASE3",
+   "countries": [
+    "Belgium",
+    "France",
+    "Germany",
+    "Ireland",
+    "Italy",
+    "Spain"
+   ],
+   "conditions": [
+    "Triple Negative Breast Cancer"
+   ],
+   "asia_countries": [],
+   "asia_focus": false,
+   "posted": "2024-10-22",
+   "summary": "Gilead's Phase 3 adjuvant TNBC trial is actively enrolling across Western Europe and needs to expand capacity into underserved markets; the Alexandrov Centre's 40 GCP-certified investigators, established oncology infrastructure, and track record in industry trials make it a natural fit for enrollment acceleration.",
+   "email": "",
+   "phone": "",
+   "contact_name": "",
+   "pi": "",
+   "channel": "Email to Gilead Oncology Clinical Operations + copied Trial Sponsor Medical Science Liaison",
+   "who": "Clinical Operations Manager or Regional Enrollment Lead, Gilead Oncology (find via EudraCT contacts or LinkedIn)",
+   "angle": "Mediogram operates an established, GCP-certified, Phase III-ready oncology site in Belarus with proven investigator experience in Gilead and competitive immunotherapy/chemotherapy trials—positioned to unlock TNBC enrollment in an adjacent geography without regulatory friction.",
+   "opener": "Hello [Name], Mediogram partners with the N.N. Alexandrov National Cancer Centre in Minsk—a 40-investigator, GCP-certified oncology hub with active Phase III infrastructure and prior Gilead trial experience. We see immediate capacity for triple-negative breast cancer adjuvant studies. Would a brief call to explore site activation for your current TNBC program be valuable? Best, [Your name], Business Development, Mediogram",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2024-512279-10-00"
   },
   {
    "nct": "NCT07185243",
